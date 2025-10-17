@@ -24,16 +24,16 @@ function Navbar() {
                 <Link href="/">صفحه اصلی</Link>
               </li>
               <li className="hover:text-blue-600">
-                <a href="">قیمت رمزوارز</a>
+                <Link href="">قیمت رمزوارز</Link>
               </li>
               <li className="hover:text-blue-600">
-                <a href="">مقالات</a>
+                <Link href="">مقالات</Link>
               </li>
               <li className="hover:text-blue-600">
-                <a href="">تماس با ما</a>
+                <Link href="">تماس با ما</Link>
               </li>
               <li className="hover:text-blue-600">
-                <a href="">سایر</a>
+                <Link href="">سایر</Link>
               </li>
             </ul>
           )}
@@ -45,19 +45,19 @@ function Navbar() {
 
           <ul className="hidden md:flex lg:gap-6 md:gap-4 flex-row-reverse items-center md:text-[14px] lg:text-[16px] text-center">
             <li className="hover:text-blue-600">
-              <a href="/">صفحه اصلی</a>
+              <Link href="/">صفحه اصلی</Link>
             </li>
             <li className="hover:text-blue-600">
-              <a href="">قیمت رمزوارز</a>
+              <Link href="">قیمت رمزوارز</Link>
             </li>
             <li className="hover:text-blue-600">
-              <a href="">مقالات</a>
+              <Link href="">مقالات</Link>
             </li>
             <li className="hover:text-blue-600">
-              <a href="">تماس با ما</a>
+              <Link href="">تماس با ما</Link>
             </li>
             <li className="hover:text-blue-600 hidden lg:block">
-              <a href="">سایر</a>
+              <Link href="">سایر</Link>
             </li>
           </ul>
         </div>

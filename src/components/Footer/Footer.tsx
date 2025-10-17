@@ -1,5 +1,6 @@
 import React from "react";
 import Image from "next/image";
+import Link from "next/link";
 
 
 function Footer() {
@@ -20,30 +21,30 @@ function Footer() {
         <div className="flex justify-between items-center flex-row-reverse w-[100%]">
         <div className="flex flex-col text-right">
           <h3 className="font-bold lg:text-[20px] text-[14px] sm:mb-4 lg:mb-2">لینک های مرتبط</h3>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">صفحه اصلی</a>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">قیمت رمزارزها</a>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">مقالات و وبلاگ</a>
-          <a className="hover:text-blue-500 sm:mt-4" href="">درباره ما</a>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">صفحه اصلی</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">قیمت رمزارزها</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">مقالات و وبلاگ</Link>
+          <Link className="hover:text-blue-500 sm:mt-4" href="">درباره ما</Link>
         </div>
         
           <div className="flex flex-col text-right sm:mt-10">
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">سوالات متداول</a>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">شرایط و قوانین</a>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">فرصت های شغلی</a>
-          <a className="hover:text-blue-500 sm:mt-4 " href="">انجمن</a>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">سوالات متداول</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">شرایط و قوانین</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">فرصت های شغلی</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 " href="">انجمن</Link>
         </div>
         <div className="flex flex-col text-right">
           <h3 className="font-bold lg:text-[20px] text-[14px] sm:mb-4 lg:mb-2">تبادل ارز</h3>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">خرید بیت کوین</a>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">خرید اتریوم</a>
-          <a className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">خرید ریپل</a>
-          <a className="hover:text-blue-500 sm:mt-4 " href="">خرید سولانا</a>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">خرید بیت کوین</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">خرید اتریوم</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 lg:mb-2" href="">خرید ریپل</Link>
+          <Link className="hover:text-blue-500 sm:mt-4 " href="">خرید سولانا</Link>
         </div>
         <div className="md:flex flex-col text-right md:mt-10 hidden">
-          <a className="hover:text-blue-500 md:mt-4 lg:mb-2" href="">خرید یواس دی کوین</a>
-          <a className="hover:text-blue-500 md:mt-4 lg:mb-2" href="">خرید چین لینک</a>
-          <a className="hover:text-blue-500 md:mt-4 lg:mb-2" href="">خرید دوج کوین</a>
-          <a className="hover:text-blue-500 md:mt-4 " href="">خرید تتر</a>
+          <Link className="hover:text-blue-500 md:mt-4 lg:mb-2" href="">خرید یواس دی کوین</Link>
+          <Link className="hover:text-blue-500 md:mt-4 lg:mb-2" href="">خرید چین لینک</Link>
+          <Link className="hover:text-blue-500 md:mt-4 lg:mb-2" href="">خرید دوج کوین</Link>
+          <Link className="hover:text-blue-500 md:mt-4 " href="">خرید تتر</Link>
         </div>
         </div>
         </div>

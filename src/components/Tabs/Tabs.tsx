@@ -24,7 +24,7 @@ const Tabs : React.FC<TabsProps> = ({activeT , onChangeT}) => {
 
   return (
     <div className="container mx-auto flex flex-col items-center text-center">
-      {/* فقط در حالت موبایل */}
+      
       <div className="relative w-full md:hidden">
         <button
           onClick={() => setOpen(!open)}
